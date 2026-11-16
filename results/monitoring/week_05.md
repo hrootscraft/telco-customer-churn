@@ -7,7 +7,6 @@ Scored 2,000 customers. Retrain recommended: **no**.
 | features | warn |
 | scores | ok |
 | outcomes | ok |
-| uplift | ok |
 
 Most drifted features:
 

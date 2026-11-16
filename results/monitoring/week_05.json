@@ -6,8 +6,7 @@
   "statuses": {
     "features": "warn",
     "scores": "ok",
-    "outcomes": "ok",
-    "uplift": "ok"
+    "outcomes": "ok"
   },
   "retrain": false,
   "reasons": [],
@@ -465,12 +464,7 @@
       "alerts": []
     }
   ],
-  "uplift": {
-    "status": "ok",
-    "n_rows": 0,
-    "arms": {},
-    "note": "not enough matured exploration rows with a prediction"
-  },
+  "uplift": null,
   "batch_date": "2024-08-04",
   "drift_injected": [
     "price_rise"
