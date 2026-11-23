@@ -10,7 +10,6 @@ Alerts:
 | features | alert |
 | scores | ok |
 | outcomes | ok |
-| uplift | ok |
 
 Most drifted features:
 
